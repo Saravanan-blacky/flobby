@@ -1,0 +1,18 @@
+same head (q,l,v)
+title - contents - vid link (2 apt channel) - completion box
+same foot
+
+tech ( two columns)
+ computer fundamentals || electronic fundamentals
+ title (read,video,practice)         title(read,video,practice)
+
+code (two columns)
+ sde sheet in a row || compiler link || yt channel
+
+extras 
+   typing,english language , vocabulary,news channel
+   
+   professors youtube channel
+
+
+ add animation confesti and regular infinite scroll
